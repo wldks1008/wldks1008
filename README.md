@@ -7,9 +7,12 @@
 **Career**  
 **<sub><sup> 2026.01 ~ now &nbsp;&nbsp; 카카오페이(Kakaopay) &nbsp; Server Developer </sup></sub>**  
 
-**Experiences**  
+**Activities**  
 **<sub><sup> 2025.04 ~ 2025.11 &nbsp;&nbsp; SW Maestro 16th 연수생 </sup></sub>**  
-**<sub><sup> 2024.03 ~ 2025.01 &nbsp;&nbsp; IT 연합 동아리 SOPT 34기 / 35기 서버 파트원 </sup></sub>**  
+**<sub><sup> 2024.03 ~ 2025.01 &nbsp;&nbsp; IT 연합 동아리 SOPT 34기 / 35기 서버 파트원 </sup></sub>** 
+
+**Contributions**  
+<sub> [`spring-kafka#4728`](https://github.com/spring-projects/spring-kafka/pull/4729) - Fixed partition pause state reporting in ConcurrentMessageListenerContainer</sub>
 
 **Education**  
 **<sub><sup> 2020.03 ~ 2026.02 &nbsp;&nbsp; SKKU Computer Education </sup></sub>**
