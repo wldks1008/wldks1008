@@ -12,7 +12,7 @@
 **<sub><sup> 2024.03 ~ 2025.01 &nbsp;&nbsp; IT 연합 동아리 SOPT 34기 / 35기 서버 파트원 </sup></sub>** 
 
 **Contributions**  
-<sub> [`spring-kafka#4728`](https://github.com/spring-projects/spring-kafka/pull/4729) - Fixed partition pause state reporting in ConcurrentMessageListenerContainer</sub>
+<sub> [**`spring-kafka#4728`**](https://github.com/spring-projects/spring-kafka/pull/4729) - Fixed partition pause state reporting in ConcurrentMessageListenerContainer</sub>
 
 **Education**  
 **<sub><sup> 2020.03 ~ 2026.02 &nbsp;&nbsp; SKKU Computer Education </sup></sub>**
